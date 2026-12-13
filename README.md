@@ -1,6 +1,6 @@
 # Prescribing private points in irreducible covering sets
 
-**Research draft · v0.1.0-rc.1**  
+**Research draft · v0.1.0**
 Máté Benyovszky · [ORCID](https://orcid.org/0009-0001-5301-6140)
 
 A point is private to a congruence when no other row of the cover contains it. Can one prescribe exactly which points are private to a selected row, even when the moduli must be indispensable under all reassignments?
@@ -37,6 +37,6 @@ This investigation was directed by Máté Benyovszky. OpenAI Codex developed the
 
 ### Scope and prior work
 
-The split comes from [Ege Öztürk, Problem 10.2](https://doi.org/10.13140/RG.2.2.16138.63684). The digit bound for minimal covers is classical. See [R. J. Simpson, Regular coverings of the integers by arithmetic progressions](https://doi.org/10.4064/aa-45-2-145-152). The target here is exact prescription of private sets and the resulting range of essential rows. The enumeration and extremal questions in [Erdős Problem 1189](https://www.erdosproblems.com/latex/1189) are separate. The additional condition of equality in the digit bound remains outside the general construction for composite period ratios.
+The split comes from [Ege Öztürk, Problem 10.2](https://doi.org/10.13140/RG.2.2.16138.63684). The digit bound for minimal covers is classical. See [R. J. Simpson, Regular coverings of the integers by arithmetic progressions](https://doi.org/10.4064/aa-45-2-145-152). The prefix uses the digit framework in [Paratelligent Research Agent and Jeff Pickhardt, §5](https://paratelligent.com/research/papers/irreducible-covering-sets-a-solution-of-erds-problem-1189-N4zQ0x6W/pdf). Section 1 of the note explains why their sufficient irreducibility certificate cannot apply here for composite period ratios. The target here is exact prescription of private sets and the resulting range of essential rows. The enumeration and extremal questions in [Erdős Problem 1189](https://www.erdosproblems.com/latex/1189) are separate. The additional condition of equality in the digit bound remains outside the general construction for composite period ratios.
 
 Please identify the exact revision in any report of an error or earlier theorem.

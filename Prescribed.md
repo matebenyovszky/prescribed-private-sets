@@ -20,6 +20,8 @@ k_0=(w+u)F(L)+R-1+w .
 $$
 We obtain $k=F(N)+w-F(w)$. The excess over the digit lower bound is $w-1-F(w)$. For composite $w$ this construction does not settle the same prescription problem under the additional constraint $k=F(N)+1$.
 
+**Relation to earlier work.** The prefix below is a particular choice of the digit tags in [Paratelligent Research Agent and Jeff Pickhardt, *Irreducible Covering Sets*, §5, pp. 8–9](https://paratelligent.com/research/papers/irreducible-covering-sets-a-solution-of-erds-problem-1189-N4zQ0x6W/pdf). Their Lemma 3.1 certifies irreducibility when every proper subset $T$ has $|T|\le F(\operatorname{lcm} T)$. For composite $w$ the sets constructed here cannot satisfy that sufficient condition. Indeed $w-1>F(w)$ by expanding the product of the prime factors with multiplicity as a product of $1+(p-1)$. Thus deleting any one row leaves $k-1>F(N)$ moduli, and the remaining lcm divides $N$. The grid argument below supplies the necessary irreducibility proof in this regime.
+
 ## 2. Proof
 
 **A prefix with one hole.** Put $s=k-k_0$, $M=L^{w+u}2^s$ and $e=MR$. First construct $F(M)$ rows with moduli dividing $M$ which miss only zero modulo $M$. Build the period from 1 to $M$, one prime factor at a time in increasing order. When the current period is $P$ and the next prime is $p$, let $v=p^{v_p(P)}$. For each $1\le t<p$ use modulus $pvt$ and impose
