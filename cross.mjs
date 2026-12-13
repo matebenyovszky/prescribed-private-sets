@@ -7,9 +7,16 @@ const indices=n=>Array.from({length:n},(_,j)=>j);
 const leastPrime=n=>{for(let p=2;p<=n;p++)if(n%p===0)return p};
 const primeAfter=n=>{do{n++}while(leastPrime(n)!==n);return n};
 const signatures=new Map(), joint=new Set();
+// Each request must occur exactly once, even when two masks give the same outcome.
+const pending=new Set();
+for(let u=2;u<=8;u++)for(let w=1;w<=8;w++){
+  for(let mask=1;mask<2**w;mask++)pending.add(JSON.stringify([u,w,mask]));
+}
 let count=0;
 for await(const line of createInterface({input:process.stdin,crlfDelay:Infinity})){
   const [u,w,mask,pairs,ee,hs]=JSON.parse(line);
+  assert([u,w,mask].every(Number.isInteger));
+  assert(pending.delete(JSON.stringify([u,w,mask])), 'Duplicate or unexpected request');
   const rows=pairs.map(r=>r.map(BigInt)),e=BigInt(ee),U=BigInt(u),W=BigInt(w);
   const ell=primeAfter(Math.max(u,w)),R=primeAfter(ell),M=e/BigInt(R);
   let base=1n;
@@ -63,6 +70,7 @@ for await(const line of createInterface({input:process.stdin,crlfDelay:Infinity}
   signatures.set(key,sig);joint.add(key+'/'+needed.size);count++;
 }
 assert.equal(count,3514);
+assert.equal(pending.size,0,'Missing requests');
 const expect=new Set();
 for(let u=2;u<=8;u++)for(let w=1;w<=8;w++){
   let g=Number(gcd(BigInt(u),BigInt(w)));
@@ -98,6 +106,7 @@ function feasible(list){
   }
   return visit(universe & ~masks.get(list[0])[0],list.slice(1));
 }
+assert(feasible(D),'The full example must admit a cover');
 for(const m of D)assert(!feasible(D.filter(d=>d!==m)));
 for(const alt of [false,true]){
   const old=[[1,2],[1,3],[2,6],[2,5],[8,10],[9,15],[16,40],[alt?36:6,120],[alt?6:4,8],[18,24]];

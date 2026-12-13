@@ -4,4 +4,4 @@
 
 Please credit Máté Benyovszky, *Prescribing private points in irreducible covering sets*, link to the [source](https://github.com/matebenyovszky/prescribed-private-sets) and the license, and indicate any changes. The README describes the role of AI in this work.
 
-The [MIT License](LICENSE) applies to the Python and Lean source, build and toolchain files and verification logs. Third-party dependencies retain their own licenses.
+The [MIT License](LICENSE) applies to the Python, JavaScript and Lean source, build and toolchain files and verification logs. Third-party dependencies retain their own licenses.

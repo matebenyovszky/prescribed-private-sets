@@ -41,9 +41,11 @@ python -B cases.py | node cross.mjs
 
 Both implementations reproduced all 3,514 cases, 275 distinct joint outcomes and the impossibility of all 11 single deletions in the small example. The two programs share the constructor and were developed by the same AI system. This checks finite instances. The proof in the note supplies the general argument.
 
+The original export contained all 3,514 different requests. In a separate test, replacing the complete record for (u, w, mask) = (2, 4, 2) with a copy of (2, 4, 1) preserved both the row count and the set of joint outcomes. The first JavaScript checker accepted this altered input. The current checker requires each expected request exactly once and also tests that the intact period-120 example admits a cover. Neither JavaScript checker is part of the v0.1.1 archive.
+
 ### Research process
 
-This investigation was directed by Máté Benyovszky. OpenAI ChatGPT Codex developed the construction and proof, wrote the programs, formalized the grid lemma and drafted the text. Anthropic Claude Opus 5.5 reviewed earlier related results and identified the question concerning the upper endpoint when the two parameters share a factor. That earlier review does not certify this new theorem. No human peer review or priority determination is claimed.
+This software arose from Máté Benyovszky’s investigation of AI-driven research. He selected the research direction, coordinated the work across AI systems and required checks of prior work, executable tests and cross-verification. OpenAI ChatGPT Codex developed the construction and proof, wrote the programs, formalized the grid lemma and drafted the text. Anthropic Claude Opus 5.5 reviewed earlier related results and identified the question concerning the upper endpoint when the two parameters share a factor. That earlier review does not certify this new theorem. No human peer review or priority determination is claimed.
 
 Máté Benyovszky uses “Astra GPT-6.3” as a project label for the Codex session. The exact OpenAI model revision is unverified. Claude identified its model in its review. Both systems are credited as tools.
 
