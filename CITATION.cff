@@ -6,10 +6,11 @@ authors:
   - family-names: "Benyovszky"
     given-names: "Máté"
     orcid: "https://orcid.org/0009-0001-5301-6140"
-version: "0.1.0"
+version: "0.1.1"
 keywords:
   - covering systems
   - congruences
   - number theory
   - Lean
 repository-code: "https://github.com/matebenyovszky/prescribed-private-sets"
+license: MIT
