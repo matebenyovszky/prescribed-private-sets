@@ -1,6 +1,7 @@
 # Prescribing private points in irreducible covering sets
 
-**Research draft · [Archived source for v0.1.1](https://github.com/matebenyovszky/prescribed-private-sets/releases/tag/v0.1.1)**
+**Research software · [Zenodo v0.1.1](https://doi.org/10.5281/zenodo.25166702) · [GitHub release](https://github.com/matebenyovszky/prescribed-private-sets/releases/tag/v0.1.1)**
+
 Máté Benyovszky · [ORCID](https://orcid.org/0009-0001-5301-6140)
 
 A point is private to a congruence when no other row of the cover contains it. Can one prescribe exactly which points are private to a selected row, even when the moduli must be indispensable under all reassignments?
@@ -54,6 +55,12 @@ Máté Benyovszky uses “Astra GPT-6.3” as a project label for the Codex sess
 The split comes from [Ege Öztürk, Problem 10.2](https://doi.org/10.13140/RG.2.2.16138.63684). The digit bound for minimal covers is classical. See [R. J. Simpson, Regular coverings of the integers by arithmetic progressions](https://doi.org/10.4064/aa-45-2-145-152). The prefix uses the digit framework in [Paratelligent Research Agent and Jeff Pickhardt, §5](https://paratelligent.com/research/papers/irreducible-covering-sets-a-solution-of-erds-problem-1189-N4zQ0x6W/pdf). Section 1 of the note explains why their sufficient irreducibility certificate cannot apply here for composite period ratios. The target here is exact prescription of private sets and the resulting range of essential rows. The enumeration and extremal questions in [Erdős Problem 1189](https://www.erdosproblems.com/latex/1189) are separate. The additional condition of equality in the digit bound remains outside the general construction for composite period ratios.
 
 Please identify the exact revision in any report of an error or earlier theorem.
+
+### Citation
+
+Benyovszky, M. (2026). *Prescribing private points in irreducible covering sets* (Version 0.1.1) [Computer software]. Zenodo. [10.5281/zenodo.25166702](https://doi.org/10.5281/zenodo.25166702)
+
+The version DOI identifies the Python and Lean archive with the written mathematical argument. For work using the later JavaScript tests, also cite the [specific checker revision](https://github.com/matebenyovszky/prescribed-private-sets/tree/8000b1da8497ad1c61356d881eea1f3feee6a7b3).
 
 ### Licenses
 
