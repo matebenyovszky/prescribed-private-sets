@@ -1,0 +1,42 @@
+# Prescribing private points in irreducible covering sets
+
+**Research draft · v0.1.0-rc.1**  
+Máté Benyovszky · [ORCID](https://orcid.org/0009-0001-5301-6140)
+
+A point is private to a congruence when no other row of the cover contains it. Can one prescribe exactly which points are private to a selected row, even when the moduli must be indispensable under all reassignments?
+
+[The note](Prescribed.md) gives a construction for every nonempty prescribed subset of the selected row in one period, at all sufficiently large input sizes for each fixed split size and period ratio. For a fixed number of private points, even the input and output moduli can be kept unchanged. The resulting corollary determines all counts of essential new rows after a split, with the displayed residues fixed.
+
+### Start with period 120
+
+Section 4 of the note gives two covers on the same eleven moduli. Splitting the modulus 30 into 4 and 60 produces two essential new rows in one case and one in the other. Only two old residues change. Both input covers have two points private to the row modulo 30.
+
+### Reproduce the checks
+
+Use Python 3.12 with assertions enabled and no third-party packages.
+
+~~~sh
+python -B -W error prescribed.py
+~~~
+
+Compare stdout with [prescribed.log](prescribed.log). The program checks all eleven single deletions of the example under arbitrary reassignment, both orientations of both examples, and 3,514 choices of parameters and private sets. For the general examples it checks the grid and the selected congruence. The proof for unbounded parameters is in the note.
+
+[Grid.lean](Grid.lean) formalizes the finite grid obstruction used in the proof. The number-theoretic construction and full theorem have not been formalized. With elan, Git and network access use the pinned toolchain and Mathlib revision.
+
+~~~sh
+lake update
+lake exe cache get
+lake env lean Grid.lean
+~~~
+
+[Grid.log](Grid.log) records the Lean version and the axiom report in an existing environment with the pinned revision.
+
+### Research process
+
+This investigation was directed by Máté Benyovszky. OpenAI Codex developed the construction and proof, wrote the programs, formalized the grid lemma and drafted the text. Anthropic Claude reviewed earlier related results and identified the question concerning the upper endpoint when the two parameters share a factor. That earlier review does not certify this new theorem. No human peer review or priority determination is claimed.
+
+### Scope and prior work
+
+The split comes from [Ege Öztürk, Problem 10.2](https://doi.org/10.13140/RG.2.2.16138.63684). The digit bound for minimal covers is classical. See [R. J. Simpson, Regular coverings of the integers by arithmetic progressions](https://doi.org/10.4064/aa-45-2-145-152). The target here is exact prescription of private sets and the resulting range of essential rows. The enumeration and extremal questions in [Erdős Problem 1189](https://www.erdosproblems.com/latex/1189) are separate. The additional condition of equality in the digit bound remains outside the general construction for composite period ratios.
+
+Please identify the exact revision in any report of an error or earlier theorem.

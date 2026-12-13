@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the exact version of this research software and consult the README for AI contributions and verification scope."
+type: software
+title: "Prescribing private points in irreducible covering sets — verification software"
+authors:
+  - family-names: "Benyovszky"
+    given-names: "Máté"
+    orcid: "https://orcid.org/0009-0001-5301-6140"
+version: "0.1.0-rc.1"
+keywords:
+  - covering systems
+  - congruences
+  - number theory
+  - Lean
