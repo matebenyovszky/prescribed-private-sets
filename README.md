@@ -1,6 +1,6 @@
 # Prescribing private points in irreducible covering sets
 
-**Research draft · v0.1.1**
+**Research draft · [Archived source for v0.1.1](https://github.com/matebenyovszky/prescribed-private-sets/releases/tag/v0.1.1)**
 Máté Benyovszky · [ORCID](https://orcid.org/0009-0001-5301-6140)
 
 A point is private to a congruence when no other row of the cover contains it. Can one prescribe exactly which points are private to a selected row, even when the moduli must be indispensable under all reassignments?
@@ -31,9 +31,21 @@ lake env lean Grid.lean
 
 [Grid.log](Grid.log) records the Lean version and the axiom report in an existing environment with the pinned revision.
 
+### Second implementation on the main branch
+
+The [JavaScript verifier](cross.mjs) and [input exporter](cases.py) were added after v0.1.1. The exporter calls the released Python constructor without supplying expected answers. The Node.js 22 verifier reads the actual congruences, reconstructs the prime-power steps, checks all lifts of the old hole at each step, and scans the final grid. It checks which new rows are indispensable by direct enumeration. For the period-120 example it branches on a missed point and tries each remaining modulus that could cover it. The original Python search branches on a modulus and tries its residues.
+
+~~~sh
+python -B cases.py | node cross.mjs
+~~~
+
+Both implementations reproduced all 3,514 cases, 275 distinct joint outcomes and the impossibility of all 11 single deletions in the small example. The two programs share the constructor and were developed by the same AI system. This checks finite instances. The proof in the note supplies the general argument.
+
 ### Research process
 
-This investigation was directed by Máté Benyovszky. OpenAI Codex developed the construction and proof, wrote the programs, formalized the grid lemma and drafted the text. Anthropic Claude reviewed earlier related results and identified the question concerning the upper endpoint when the two parameters share a factor. That earlier review does not certify this new theorem. No human peer review or priority determination is claimed.
+This investigation was directed by Máté Benyovszky. OpenAI ChatGPT Codex developed the construction and proof, wrote the programs, formalized the grid lemma and drafted the text. Anthropic Claude Opus 5.5 reviewed earlier related results and identified the question concerning the upper endpoint when the two parameters share a factor. That earlier review does not certify this new theorem. No human peer review or priority determination is claimed.
+
+Máté Benyovszky uses “Astra GPT-6.3” as a project label for the Codex session. The exact OpenAI model revision is unverified. Claude identified its model in its review. Both systems are credited as tools.
 
 ### Scope and prior work
 
