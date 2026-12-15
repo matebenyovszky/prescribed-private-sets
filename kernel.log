@@ -1,0 +1,95 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking Foundations
+Checking Grid
+'Grid.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Normalize
+'Deletion.IRR.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.Frame.Period.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PermLabels
+'Residues.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.normalizeAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SmoothPart
+'Deletion.GridCover.chooseLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.columnImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.smoothPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.newNotOld' depends on axioms: [propext, Quot.sound]
+Checking Labels
+Checking Prefix
+'Residues.labelCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.Prefix.Step.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.Prefix.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.Prefix.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.Prefix.forPaper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Essential
+'Residues.Split.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.Split.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.Split.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking JointRange
+Checking Example120
+'Residues.rangeClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.jointRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LiftCount
+'Residues.Example120.exampleSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.Example120.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.cellCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.indexCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.Split.liftCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GridCover
+'Deletion.GridCover.fibre_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.Shape.allActive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.Shape.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.Shape.irr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.Example120.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.Example120.irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residues.Example120.fullExample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GridDisplay
+'Deletion.GridCover.Available' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GridModuli
+Checking GridRealize
+'Deletion.GridCover.Available.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.Available.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.Available.lcm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.Available.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.paperData' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FreshSplit
+Checking GridFamily
+'Deletion.GridCover.paperWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.fixedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GridSplit
+'Deletion.GridCover.freshSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.toSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.fixedRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Prescribed
+Checking GridExcess
+'Deletion.GridCover.prescribedAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.firstParameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.weightBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.erasePeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.compositeExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FibreVector
+'Deletion.GridCover.fibreVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.GridCover.Prescribed.fibreSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Grid
+replaying Foundations
+replaying Normalize
+replaying PermLabels
+replaying SmoothPart
+replaying Labels
+replaying Prefix
+replaying Essential
+replaying Example120
+replaying JointRange
+replaying LiftCount
+replaying GridCover
+replaying GridDisplay
+replaying GridModuli
+replaying GridRealize
+replaying FreshSplit
+replaying GridFamily
+replaying GridSplit
+replaying GridExcess
+replaying Prescribed
+replaying FibreVector
+PASS

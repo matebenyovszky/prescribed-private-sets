@@ -1,6 +1,6 @@
 # Prescribing all private points of one congruence in an irreducible covering set
 
-Máté Benyovszky · Research draft · 13 December 2026  
+Máté Benyovszky · Research note · v0.2.0 · 15 December 2026  
 [ORCID](https://orcid.org/0009-0001-5301-6140) · [Research process and scope](README.md#research-process)
 
 ## 1. Statement
@@ -12,7 +12,7 @@ Y=\{y\in\mathbb Z/w\mathbb Z:\ a+ey\text{ is covered by this row alone}\},
 $$
 Fix an integer representative for $a$. We use $a=0$ throughout the construction.
 
-**Theorem.** Fix $u\ge2$ and $w\ge1$. For every sufficiently large $k$ and every nonempty $Y\subseteq\mathbb Z/w\mathbb Z$ there exists an irreducible set of $k$ moduli and a covering assignment for which the row $0\bmod e$ has precisely this private set and $N=ew$. The row admits a split of the type in [E. Öztürk, Problem 10.2, p. 13](https://doi.org/10.13140/RG.2.2.16138.63684), with $u$ distinct fresh moduli. For fixed $u,w,k$ and $|Y|$, even the **input moduli** and the **split moduli** can be held fixed while $Y$ varies. Only residues need change. The construction also works for the extended definition allowing $\gcd(u,N)=1$.
+**Theorem.** Fix $u\ge2$ and $w\ge1$. For every sufficiently large $k$ and every nonempty $Y\subseteq\mathbb Z/w\mathbb Z$ there exists an irreducible set of $k$ moduli and a covering assignment for which the row $0\bmod e$ has precisely this private set and $N=ew$. The row admits a split of the type in [E. Öztürk, Problem 10.2, p. 13](https://doi.org/10.13140/RG.2.2.16138.63684), with $u$ distinct fresh moduli. For fixed $u,w,k$ and $|Y|$, even the **input moduli** and the **split moduli** can be held fixed while $Y$ varies. Only residues need change. Here $u\mid L\mid e\mid N$ with $L$ defined below. The construction therefore applies when common factors are permitted, including definitions that also allow coprime inputs. It does not impose $\gcd(u,N)=1$.
 
 Write $F(n)=\sum_{p\mid n}v_p(n)(p-1)$. Choose the first two primes $\ell<R$ strictly above $\max(u,w,2)$, and put $L=\operatorname{lcm}(1,\ldots,R-1)$. One explicit threshold is
 $$
@@ -96,4 +96,4 @@ The prefix misses precisely zero modulo 6. Over that class use $x=6c$. The first
 
 The same moduli illustrate both endpoints. Replace $(6,120)$ by $(36,120)$ and $(4,8)$ by $(6,8)$. The restricted columns now serve second coordinates $0,2$ and the unrestricted ones serve $1,3$. Thus $Y=\{0,2\}$ has the same size, but both private points are even, giving $J=1$. The argument excluding deletions of the input depends only on the moduli. With either assignment the split at $30$ uses the same moduli $4,60$.
 
-Run **python -B -W error prescribed.py** from this directory. The script exhausts the small example's single deletions, checks both split orientations and tests the general construction for $2\le u\le8$, $1\le w\le8$ and every nonempty $Y$. It scans the grids and the lifts of the distinguished row, without scanning large full periods. The all-parameter proof is above.
+Run **python -B -W error prescribed.py** from this directory. The script exhausts the small example's single deletions, checks both split orientations and tests the general construction for $2\le u\le8$, $1\le w\le8$ and every nonempty $Y$. It scans the grids and the lifts of the distinguished row, without scanning large full periods. The [statement guide](SCOPE.md) links the all-parameter proof to its Lean formalization.

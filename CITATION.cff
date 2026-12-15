@@ -6,10 +6,10 @@ authors:
   - family-names: "Benyovszky"
     given-names: "Máté"
     orcid: "https://orcid.org/0009-0001-5301-6140"
-version: "0.1.1"
-date-released: 2026-12-13
-doi: "10.5281/zenodo.25166702"
-url: "https://zenodo.org/records/25166702"
+version: "0.2.0"
+date-released: 2026-12-15
+doi: "10.5281/zenodo.25226209"
+url: "https://zenodo.org/records/25226209"
 keywords:
   - covering systems
   - congruences
